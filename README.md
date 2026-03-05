@@ -45,6 +45,20 @@ Interactive hand cursor feedback on buttons to improve usability.
 - Object-Oriented Programming (OOP)
 - Java Swing / JavaFX
 
+## Screenshots
+
+### Main Calculator Interface
+![Main UI](images/calculator-main.png)
+
+### Dark Mode
+![Dark Mode](images/calculator-dark.png)
+
+### Scientific Mode
+![Scientific Mode](images/calculator-scientific.png)
+
+### Memory Functions
+![Memory](images/calculator-memory.png)
+
 ## Author
 Rashmi Tharuka   
 Software Engineering Undergraduate
